@@ -1,0 +1,193 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image:url("download\ \(1\).jpg");
+    background-size: contain;
+    background-attachment: scroll;
+    font-family:Georgia, serif;
+    border:8px solid greenyellow;
+}
+
+
+
+.top-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:40px;
+}
+
+.box{
+    background:black;
+    color:white;
+    border:6px solid red;
+    border-radius:35px;
+    text-align:center;
+    padding:25px;
+    font-style:italic;
+}
+
+.welcome{
+    width:28%;
+}
+
+.navbar{
+    width:38%;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-size:22px;
+}
+
+.contact{
+    width:28%;
+}
+
+/* Offer + Form */
+
+.middle-section{
+    display:flex;
+    justify-content:space-around;
+    align-items:flex-start;
+    margin-top:30px;
+}
+
+.offer-circle{
+    width:420px;
+    height:420px;
+    border-radius:50%;
+    background:#5dc5c8;
+    border:8px solid gray;
+    text-align:center;
+    padding:100px 30px;
+    font-style:italic;
+    font-weight:bold;
+}
+
+.offer-circle h2{
+    margin:20px 0;
+    text-decoration:underline;
+}
+
+.register-box{
+    width:42%;
+    border:6px dashed red;
+    text-align:center;
+    color:red;
+    background:rgba(255,255,255,0.05);
+    padding:20px;
+}
+
+.register-box h1{
+    margin-bottom:20px;
+}
+
+.register-box form{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.register-box label{
+    margin-top:25px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.register-box input{
+    margin-top:8px;
+    padding:8px;
+}
+
+.register-box button{
+    margin-top:20px;
+    padding:8px 15px;
+}
+
+/* Menu Heading */
+
+.menu-heading{
+    width:35%;
+    margin:50px auto;
+    text-align:center;
+    background:black;
+    color:white;
+    border:6px solid red;
+    border-radius:30px;
+    padding:25px;
+    font-style:italic;
+}
+
+/* Menu Cards */
+
+.menu-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-evenly;
+    gap:40px;
+    padding:50px;
+}
+
+.card{
+    width:30%;
+    background:#22dce2;
+    border:3px solid green;
+    border-radius:30px;
+    text-align:center;
+    padding:25px;
+}
+
+.card h2{
+    color:darkblue;
+    margin-bottom:15px;
+    font-size:40px;
+}
+
+.card ul{
+    margin-top:15px;
+    text-align:left;
+    padding-left:40px;
+}
+
+.card li{
+    font-size:20px;
+    margin:8px 0;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    .top-container,
+    .middle-section{
+        flex-direction:column;
+        gap:30px;
+    }
+
+    .welcome,
+    .navbar, 
+    .contact,
+    .register-box,
+    .card{
+        width:90%;
+    }
+
+    .offer-circle{
+        width:320px;
+        height:320px;
+        padding:70px 20px;
+    }
+
+    .menu-heading{
+        width:80%;
+    }
+}
